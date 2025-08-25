@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Retails shop</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+        <style> 
+            nav {
+                display: flex;
+                height: 10px;
+                justify-content: space-between;
+                padding: 1rem;
+                align-items: center;
+                color: black;
+                background-color:lightgray ;
+            }
+           
+            ul {
+               display: flex;
+               list-style: none;
+               padding-right: 0px;
+               gap: 1rem; 
+            }
+            
+            h2 {
+                position: absolute;
+                top: 530px;
+                right: 980px;
+            }
+            a {
+                text-decoration: none;
+                cursor: pointer;
+            }
+            a:hover {
+                color: antiquewhite;
+            }
+           
+            
+            .image-container {
+                height: 30rem;
+            }
+            .image-container > img {
+                height: 500px;
+                width: 100%;
+                object-fit: cover;                
+            }
+           
+            .container div {
+                display: flex;               
+                gap: 4.9rem;
+                font-size: 20px;
+                padding: 5px;             
+            }
+            i:hover{
+              cursor: pointer;  
+              transform: scale(1.05);
+            }            
+            
+        </style>
+    </head>
+    <body>
+        <nav>
+            <ul>
+                <a><li>Customers</li></a>
+                <a><li>Sales</li></a>
+                <a><li>Purchase</li></a>
+                <a><li>Inventary</li></a>
+                <a><li>Reports</li></a>
+                <a><li>Tools</li></a>
+                <a><li>Help</li></a>
+                <a><li>Exit</li></a>
+            </ul>                    
+        </nav>       
+
+        <nav class="container">
+        <div class="icon">
+            <div><i class="fa-solid fa-floppy-disk"></i></div>
+            <div><i class="fa-solid fa-file-arrow-down"></i></div>            
+            <div><i class="fa-solid fa-barcode"></i></div>
+            <div><i class="fa-solid fa-print"></i></div>
+            <div><i class="fa-regular fa-file"></i></div>
+            <div><i class="fa-solid fa-file-arrow-up"></i></div>
+            <div><i class="fa-solid fa-folder-open"></i></div>
+            <div><i class="fa-solid fa-chart-simple"></i></div>
+            <div><i class="fa-solid fa-power-off"></i></div>
+            <div><i class="fa-solid fa-message"></i></div>
+            <div><i class="fa-solid fa-arrow-down" style="background-color: rgb(239, 60, 60); color:white; border-radius: 50%;padding: 5px; "></i></div>
+            <div><i class="fa-solid fa-gear"></i></div>
+        </div>
+        </nav>
+
+        <h2>www.xyz.com/retaileasy</h2>
+        
+        <div class="image-container">
+        <img 
+        src="retails.png"
+        alt="hero component"        
+        />
+        </div> 
+                
+        
+    </body>
+</html>
